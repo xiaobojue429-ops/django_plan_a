@@ -9,6 +9,9 @@ pip install -r requirements.txt
 python manage.py makemigrations instances
 python manage.py migrate
 
+# 填充演示数据（部门/集群/实例 + 当日统计快照）
+python manage.py seed
+
 # 启动 Django
 python manage.py runserver
 
@@ -67,8 +70,4 @@ curl -X POST http://127.0.0.1:8000/api/instances/1/probe/
 5. **请求耗时中间件**：`RequestTimingMiddleware` 用 `time.perf_counter()` 计时，
    写日志并回传 `X-Request-Duration-Ms` 响应头。
 
-## 运行测试
 
-```bash
-python manage.py test instances
-```

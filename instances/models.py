@@ -1,7 +1,6 @@
 """多表模型：部门 Department -> 集群 Cluster -> 实例 DBInstance（含外键）。
 
 密码字段使用 Django 内置的 PasswordHasher 进行单向哈希 + 随机 salt 加密存储，
-轮换后旧密码不可逆，满足“加密记录”的安全要求。
 """
 from django.db import models
 from django.contrib.auth.hashers import make_password
