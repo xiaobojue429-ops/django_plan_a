@@ -67,8 +67,4 @@ curl -X POST http://127.0.0.1:8000/api/instances/1/probe/
 5. **请求耗时中间件**：`RequestTimingMiddleware` 用 `time.perf_counter()` 计时，
    写日志并回传 `X-Request-Duration-Ms` 响应头。
 
-## 运行测试
 
-```bash
-python manage.py test instances
-```
