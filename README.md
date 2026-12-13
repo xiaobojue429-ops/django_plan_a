@@ -9,9 +9,6 @@ pip install -r requirements.txt
 python manage.py makemigrations instances
 python manage.py migrate
 
-# 填充演示数据（部门/集群/实例 + 当日统计快照）
-python manage.py seed
-
 # 启动 Django
 python manage.py runserver
 

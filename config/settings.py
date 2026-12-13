@@ -103,6 +103,6 @@ CELERY_BEAT_SCHEDULE = {
     # 每天 00:00 按部门 × 集群统计实例数量并入库
     "daily-instance-statistics": {
         "task": "instances.tasks.daily_statistics",
-        "schedule": crontab(hour=0, minute=0),  # 每天 00:00
+        "schedule": crontab(hour=0, minute=0),          # 每天 00:00
     },
 }
